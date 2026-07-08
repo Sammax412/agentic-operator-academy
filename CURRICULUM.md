@@ -3,7 +3,7 @@
 **Student:** Darren — rising junior CS major, CS1-level hands-on coding, Python focus, empty GitHub, Max 20x plan.
 **Goal:** By Fall 2026 recruiting season: a public portfolio that says *"I automate business workflows with AI agents"* — aimed at finance-with-tech-angle and AI-consultancy roles, not pure SWE.
 **Skill target:** Read-and-review code literacy + expert agent orchestration. Zero code-writing drills.
-**Format:** 47 subunits across 19 modules and 4 phases, with 4 portfolio projects woven through. Each subunit = a medium-length read + a quiz + (usually) a hands-on agent task.
+**Format:** 54 subunits across 19 modules and 4 phases, with 5 portfolio projects woven through. Each subunit = a medium-length read + a quiz + (usually) a hands-on agent task.
 
 ---
 

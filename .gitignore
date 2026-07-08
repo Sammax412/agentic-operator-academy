@@ -15,3 +15,5 @@ data/*.db-journal
 # Env / secrets (never commit keys)
 .env
 .env.*
+data/*.db-shm
+data/*.db-wal
