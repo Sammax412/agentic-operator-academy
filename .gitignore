@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Local state — your progress/streaks live here, not in git
+data/*.db
+data/*.db-journal
+
+# OS noise
+.DS_Store
+
+# Env / secrets (never commit keys)
+.env
+.env.*
